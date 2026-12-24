@@ -1,0 +1,315 @@
+{
+ "year": 2026,
+ "series": [
+  {
+   "year": 2018,
+   "capacity": 2205,
+   "children": 2086,
+   "applied": null,
+   "refused": 187
+  },
+  {
+   "year": 2019,
+   "capacity": 2340,
+   "children": 2213,
+   "applied": null,
+   "refused": 274
+  },
+  {
+   "year": 2020,
+   "capacity": 2404,
+   "children": 2205,
+   "applied": null,
+   "refused": 433
+  },
+  {
+   "year": 2021,
+   "capacity": 2349,
+   "children": 2286,
+   "applied": 1795,
+   "refused": 535
+  },
+  {
+   "year": 2022,
+   "capacity": 2434,
+   "children": 2303,
+   "applied": 1884,
+   "refused": 690
+  },
+  {
+   "year": 2023,
+   "capacity": 2569,
+   "children": 2393,
+   "applied": 1860,
+   "refused": 496
+  },
+  {
+   "year": 2024,
+   "capacity": 2660,
+   "children": 2473,
+   "applied": 1672,
+   "refused": 657
+  },
+  {
+   "year": 2025,
+   "capacity": 2741,
+   "children": 2459,
+   "applied": 1893,
+   "refused": 646
+  }
+ ],
+ "kindergartens": [
+  {
+   "address": "Teodora Tekela 1",
+   "founder": "mestská",
+   "children": 147
+  },
+  {
+   "address": "Limbová 3",
+   "founder": "súkromná",
+   "children": 132
+  },
+  {
+   "address": "V jame 27",
+   "founder": "mestská",
+   "children": 130
+  },
+  {
+   "address": "Spartakovská 6",
+   "founder": "mestská",
+   "children": 119
+  },
+  {
+   "address": "Limbová 4",
+   "founder": "mestská",
+   "children": 115
+  },
+  {
+   "address": "Spojná ulica 6",
+   "founder": "mestská",
+   "children": 108
+  },
+  {
+   "address": "Okružná 19",
+   "founder": "mestská",
+   "children": 96
+  },
+  {
+   "address": "Vajanského 3",
+   "founder": "mestská",
+   "children": 92
+  },
+  {
+   "address": "Kornela Mahra 9",
+   "founder": "mestská",
+   "children": 89
+  },
+  {
+   "address": "Andreja Kubinu 34",
+   "founder": "mestská",
+   "children": 84
+  },
+  {
+   "address": "Hodžova 40",
+   "founder": "mestská",
+   "children": 83
+  },
+  {
+   "address": "L. van Beethovena 16",
+   "founder": "mestská",
+   "children": 78
+  },
+  {
+   "address": "Ulica Ivana Krasku 29",
+   "founder": "mestská",
+   "children": 74
+  },
+  {
+   "address": "Okružná 27",
+   "founder": "mestská",
+   "children": 69
+  },
+  {
+   "address": "Ulica Terézie Vansovej 1",
+   "founder": "cirkevná",
+   "children": 67
+  },
+  {
+   "address": "Čajkovského 28",
+   "founder": "mestská",
+   "children": 67
+  },
+  {
+   "address": "Spartakovská 10",
+   "founder": "mestská",
+   "children": 65
+  },
+  {
+   "address": "Jiráskova 25",
+   "founder": "mestská",
+   "children": 61
+  },
+  {
+   "address": "Ľudová 27",
+   "founder": "mestská",
+   "children": 61
+  },
+  {
+   "address": "Ustianska 11",
+   "founder": "cirkevná",
+   "children": 59
+  },
+  {
+   "address": "Murgašova 13",
+   "founder": "mestská",
+   "children": 56
+  },
+  {
+   "address": "Ulica Maxima Gorkého 21",
+   "founder": "mestská",
+   "children": 55
+  },
+  {
+   "address": "V jame 3",
+   "founder": "mestská",
+   "children": 52
+  },
+  {
+   "address": "Markovičova 2300/40",
+   "founder": "súkromná",
+   "children": 44
+  },
+  {
+   "address": "Dedinská 27",
+   "founder": "súkromná",
+   "children": 43
+  },
+  {
+   "address": "Botanická 12",
+   "founder": "mestská",
+   "children": 42
+  },
+  {
+   "address": "Ružindolská 8",
+   "founder": "mestská",
+   "children": 40
+  },
+  {
+   "address": "Markovičova 1/A",
+   "founder": "súkromná",
+   "children": 36
+  },
+  {
+   "address": "Vančurova 38",
+   "founder": "mestská",
+   "children": 36
+  },
+  {
+   "address": "Halenárska 45",
+   "founder": "cirkevná",
+   "children": 34
+  },
+  {
+   "address": "Spartakovská 5",
+   "founder": "mestská",
+   "children": 33
+  },
+  {
+   "address": "Narcisová 2",
+   "founder": "mestská",
+   "children": 32
+  },
+  {
+   "address": "Ulica Ružindolská 3185/4",
+   "founder": "súkromná",
+   "children": 30
+  },
+  {
+   "address": "Ulica Terézie Vansovej 29",
+   "founder": "súkromná",
+   "children": 28
+  },
+  {
+   "address": "Ulica Jeruzalemská 2",
+   "founder": "súkromná",
+   "children": 25
+  },
+  {
+   "address": "Ulica Karola Elberta 9",
+   "founder": "súkromná",
+   "children": 18
+  },
+  {
+   "address": "Medová ulica 10241/25",
+   "founder": "súkromná",
+   "children": 12
+  }
+ ],
+ "primary": [
+  {
+   "address": "Spartakovská 5",
+   "founder": "mestská",
+   "children": 784
+  },
+  {
+   "address": "Nám.Slov.uč.tovarišstva 1",
+   "founder": "mestská",
+   "children": 777
+  },
+  {
+   "address": "Ulica Jána Bottu 27",
+   "founder": "mestská",
+   "children": 729
+  },
+  {
+   "address": "Atómová 1",
+   "founder": "mestská",
+   "children": 592
+  },
+  {
+   "address": "Vančurova 38",
+   "founder": "mestská",
+   "children": 539
+  },
+  {
+   "address": "Kornela Mahra 11",
+   "founder": "mestská",
+   "children": 533
+  },
+  {
+   "address": "Halenárska 45",
+   "founder": "cirkevná",
+   "children": 495
+  },
+  {
+   "address": "Andreja Kubinu 34",
+   "founder": "mestská",
+   "children": 477
+  },
+  {
+   "address": "Limbová 3",
+   "founder": "súkromná",
+   "children": 389
+  },
+  {
+   "address": "Ulica Maxima Gorkého 21",
+   "founder": "mestská",
+   "children": 383
+  },
+  {
+   "address": "Ulica Ivana Krasku 29",
+   "founder": "mestská",
+   "children": 225
+  },
+  {
+   "address": "Mozartova 10",
+   "founder": "cirkevná",
+   "children": 193
+  },
+  {
+   "address": "Ulica Zavarská 9",
+   "founder": "súkromná",
+   "children": 152
+  }
+ ]
+}

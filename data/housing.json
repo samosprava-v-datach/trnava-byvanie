@@ -1,0 +1,2091 @@
+{
+ "updated": "2026-12-24",
+ "flats": {
+  "years": [
+   {
+    "year": 2008,
+    "bd": 392,
+    "rd": 105,
+    "permits": 363,
+    "unknown": 0
+   },
+   {
+    "year": 2009,
+    "bd": 161,
+    "rd": 108,
+    "permits": 187,
+    "unknown": 4
+   },
+   {
+    "year": 2010,
+    "bd": 131,
+    "rd": 99,
+    "permits": 229,
+    "unknown": 2
+   },
+   {
+    "year": 2011,
+    "bd": 247,
+    "rd": 132,
+    "permits": 130,
+    "unknown": 6
+   },
+   {
+    "year": 2012,
+    "bd": 139,
+    "rd": 99,
+    "permits": 131,
+    "unknown": 1
+   },
+   {
+    "year": 2013,
+    "bd": 10,
+    "rd": 118,
+    "permits": 301,
+    "unknown": 0
+   },
+   {
+    "year": 2014,
+    "bd": 98,
+    "rd": 116,
+    "permits": 92,
+    "unknown": 1
+   },
+   {
+    "year": 2015,
+    "bd": 135,
+    "rd": 79,
+    "permits": 436,
+    "unknown": 1
+   },
+   {
+    "year": 2016,
+    "bd": 71,
+    "rd": 106,
+    "permits": 686,
+    "unknown": 0
+   },
+   {
+    "year": 2017,
+    "bd": 252,
+    "rd": 125,
+    "permits": 603,
+    "unknown": 1
+   },
+   {
+    "year": 2018,
+    "bd": 294,
+    "rd": 119,
+    "permits": 370,
+    "unknown": 9
+   },
+   {
+    "year": 2019,
+    "bd": 377,
+    "rd": 154,
+    "permits": 195,
+    "unknown": 9
+   },
+   {
+    "year": 2020,
+    "bd": 285,
+    "rd": 137,
+    "permits": 423,
+    "unknown": 25
+   },
+   {
+    "year": 2021,
+    "bd": 337,
+    "rd": 118,
+    "permits": 1757,
+    "unknown": 0
+   },
+   {
+    "year": 2022,
+    "bd": 175,
+    "rd": 111,
+    "permits": 312,
+    "unknown": 1
+   },
+   {
+    "year": 2023,
+    "bd": 443,
+    "rd": 84,
+    "permits": 451,
+    "unknown": 3
+   },
+   {
+    "year": 2024,
+    "bd": 514,
+    "rd": 50,
+    "permits": 434,
+    "unknown": 1
+   },
+   {
+    "year": 2025,
+    "bd": 310,
+    "rd": 45,
+    "permits": 194,
+    "unknown": 3
+   },
+   {
+    "year": 2026,
+    "bd": 245,
+    "rd": 44,
+    "permits": 130,
+    "unknown": 0
+   }
+  ],
+  "large": [
+   {
+    "year": 2026,
+    "name": "Obytný súbor Cukrova I. - Bytový dom A1",
+    "flats": 114
+   },
+   {
+    "year": 2026,
+    "name": "Bytové domy Kamenný mlyn v rozsahu SO 01 BD A, SO 02 BD B, SO 03 BD C, SO 04 BD DA, SO 03, SO 06, SO 09, SO 10",
+    "flats": 97
+   },
+   {
+    "year": 2025,
+    "name": "Obytný súbor Zátvor II, Ulica Veterná - Bytový dom B09.1 - sekcia A + B",
+    "flats": 96
+   },
+   {
+    "year": 2025,
+    "name": "Bytový dom - Pri aleji",
+    "flats": 77
+   },
+   {
+    "year": 2025,
+    "name": "Obytný súbor Zátvor II., Ulica Veterná, Trnava - Bytový dom B09.2 - sekcia C",
+    "flats": 70
+   },
+   {
+    "year": 2024,
+    "name": "Obytný súbor Nová Trnava - SO 106",
+    "flats": 230
+   },
+   {
+    "year": 2024,
+    "name": "Bytový dom s polyfunkciou, Mikovíniho a Zelenečská ulica, SO 01.1 - Hlavný stavebný objekt - Bytový dom s polyfunkciou",
+    "flats": 128
+   },
+   {
+    "year": 2024,
+    "name": "Obytná zóna Trnava - Cukrovar I. etapa (4 BD, STL, VO, Telekomunikačné/OK a sadové úpravy)",
+    "flats": 119
+   },
+   {
+    "year": 2023,
+    "name": "Obytný súbor Nová Trnava - SO 105",
+    "flats": 225
+   },
+   {
+    "year": 2023,
+    "name": "Obytný súbor Zátvor II., Ulica Veterná, Trnava - Bytový dom B07.2 - sekcia B + C",
+    "flats": 104
+   },
+   {
+    "year": 2023,
+    "name": "Obytný súbor Zátvor II., Ulica Veterná, Trnava - Bytový dom B07.1 - sekcia A",
+    "flats": 62
+   },
+   {
+    "year": 2022,
+    "name": "Obytný súbor Zátvor II., Ulica Piešťanská - etapa E1 - Bytový dom s občianskou vybavenosťou E11, Bytový dom E12",
+    "flats": 126
+   },
+   {
+    "year": 2021,
+    "name": "Obytný súbor - Zátvor II. Piešťanská cesta -Bytový dom A01, Bytový dom A02",
+    "flats": 147
+   },
+   {
+    "year": 2021,
+    "name": "Obytný súbor Zátvor II., Ulica Veterná - Bytový dom B05.1 - sekcia A+B - parc. č. 5292/616, /617, /618, /673, /674, /675, /676, /677, /678, /679, /683",
+    "flats": 107
+   },
+   {
+    "year": 2021,
+    "name": "Obytný súbor Zátvor II., Ulica Veterná - Bytový dom B05.2 - sekcia C",
+    "flats": 58
+   },
+   {
+    "year": 2020,
+    "name": "Obytný súbor-Bytové domy s polyfunkciou, Mikovíniho uliica, Trnava",
+    "flats": 129
+   },
+   {
+    "year": 2020,
+    "name": "Obytná zóna - Bytové domy Trnava - Modranka, Topoľová ulica - juh",
+    "flats": 77
+   },
+   {
+    "year": 2019,
+    "name": "Obytný súbor Zátvor II, ulica Veterná, Trnava; Obytný súbor Arboria Trnava - Bytový dom B06 - sekcia B + C",
+    "flats": 99
+   },
+   {
+    "year": 2019,
+    "name": "CITY RESIDENCE TRNAVA",
+    "flats": 61
+   },
+   {
+    "year": 2019,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 106 - Bytový dom B06.1 - sekcia A",
+    "flats": 55
+   },
+   {
+    "year": 2018,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 104 Bytový dom B04",
+    "flats": 77
+   },
+   {
+    "year": 2018,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 104 Bytový dom B04 - sekcia A",
+    "flats": 68
+   },
+   {
+    "year": 2017,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 102 - Bytový dom B02 - sekcia A + B",
+    "flats": 94
+   },
+   {
+    "year": 2016,
+    "name": "Bytový dom Bottova, Trnava - I. a II. etapa",
+    "flats": 68
+   },
+   {
+    "year": 2015,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. -SO 101-3 Bytový dom B01 - sekcia C, SO 101-4 Bytový dom B01 - sekcia D",
+    "flats": 87
+   },
+   {
+    "year": 2014,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 101 - Bytový dom B01 - Sekcia A a B",
+    "flats": 81
+   },
+   {
+    "year": 2012,
+    "name": "Obytný súbor - Zátvor II, Veterná ul. - SO 103 - Bytový dom B03 : Sekcia \"A\", Sekcia \"B\", Rampa do podzemnej garáže, Prípojka splaškovej kanalizácie, Prípojka dažďovej kanalizácie, Vodovodná prípojka, Drobná architektúra, Sadové úpravy k B03",
+    "flats": 94
+   },
+   {
+    "year": 2011,
+    "name": "Polyfunkčný bytový dom, Botanická ulica Trnava",
+    "flats": 155
+   },
+   {
+    "year": 2011,
+    "name": "Polyfunkčný bytový dom",
+    "flats": 61
+   },
+   {
+    "year": 2010,
+    "name": "Bytový dom s polyfunkciou",
+    "flats": 51
+   },
+   {
+    "year": 2010,
+    "name": "Polyfunkčný bytový dom",
+    "flats": 50
+   },
+   {
+    "year": 2008,
+    "name": "Nájomný bytový dom - 88 b.j. na Tajovského ul.v Trnave",
+    "flats": 88
+   },
+   {
+    "year": 2008,
+    "name": "Bytový dom na Ulici K.Mahra",
+    "flats": 87
+   },
+   {
+    "year": 2008,
+    "name": "Bytový dom CASSALLE",
+    "flats": 54
+   }
+  ],
+  "elsewhere": 5
+ },
+ "builders": {
+  "total": 3058,
+  "large": [
+   {
+    "name": "Arboria",
+    "icos": [
+     "48336386",
+     "48336572",
+     "50644572",
+     "50644670",
+     "50645579",
+     "50645765",
+     "51805766",
+     "52134997"
+    ],
+    "flats": 1199,
+    "supplier": null
+   },
+   {
+    "name": "Terra Trnavia",
+    "icos": [
+     "52488284"
+    ],
+    "flats": 455,
+    "supplier": null
+   },
+   {
+    "name": "MIKO",
+    "icos": [
+     "45342245",
+     "52084833"
+    ],
+    "flats": 257,
+    "supplier": null
+   },
+   {
+    "name": "Holand Invest a.s.",
+    "icos": [
+     "45715653"
+    ],
+    "flats": 157,
+    "supplier": "45715653"
+   },
+   {
+    "name": "UNITED Real Estate, s. r. o.",
+    "icos": [
+     "53606361"
+    ],
+    "flats": 119,
+    "supplier": "53606361"
+   },
+   {
+    "name": "EMPARK, s.r.o. a AJ GROUP, s.r.o.",
+    "icos": [
+     "35947322",
+     "36238813"
+    ],
+    "flats": 77,
+    "supplier": null
+   },
+   {
+    "name": "SL Trading s.r.o.",
+    "icos": [
+     "45698031"
+    ],
+    "flats": 77,
+    "supplier": "45698031"
+   },
+   {
+    "name": "ESM-YZAMER, energetické služby a monitoring s.r.o. a Bottova, s.r.o.",
+    "icos": [
+     "36226904",
+     "48141305"
+    ],
+    "flats": 68,
+    "supplier": null
+   },
+   {
+    "name": "AK Immobilien s.r.o.",
+    "icos": [
+     "44053134"
+    ],
+    "flats": 61,
+    "supplier": "44053134"
+   },
+   {
+    "name": "Medipront, s.r.o.",
+    "icos": [
+     "50087649"
+    ],
+    "flats": 50,
+    "supplier": "50087649"
+   }
+  ]
+ },
+ "permits": [
+  {
+   "name": "Nová Trnava, budova SO 102",
+   "year": 2021,
+   "flats": 230,
+   "finished": 0,
+   "extended": [
+    2024,
+    2026
+   ],
+   "plan": false,
+   "companies": [
+    "Terra Trnavia, s.r.o."
+   ]
+  },
+  {
+   "name": "Nová Trnava, budova SO 101",
+   "year": 2021,
+   "flats": 224,
+   "finished": 0,
+   "extended": [
+    2024,
+    2026
+   ],
+   "plan": false,
+   "companies": [
+    "Terra Trnavia, s.r.o."
+   ]
+  },
+  {
+   "name": "Nová Trnava, budova SO 107",
+   "year": 2021,
+   "flats": 166,
+   "finished": 0,
+   "extended": [
+    2024,
+    2026
+   ],
+   "plan": false,
+   "companies": [
+    "Terra Trnavia, s.r.o."
+   ]
+  },
+  {
+   "name": "Nová Trnava, budova SO 103",
+   "year": 2021,
+   "flats": 163,
+   "finished": 0,
+   "extended": [
+    2024,
+    2026
+   ],
+   "plan": false,
+   "companies": [
+    "Terra Trnavia, s.r.o."
+   ]
+  },
+  {
+   "name": "Nová Trnava, budova SO 104",
+   "year": 2021,
+   "flats": 78,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Terra Trnavia, s.r.o."
+   ]
+  },
+  {
+   "name": "Obytná zóna Cukrová (Rybník), 9 domov",
+   "year": 2021,
+   "flats": 84,
+   "finished": 50,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Cukrová s.r.o."
+   ]
+  },
+  {
+   "name": "Arboria, Veterná, dom B10.2",
+   "year": 2023,
+   "flats": 104,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Arboria BD10, s. r. o."
+   ]
+  },
+  {
+   "name": "Arboria, Veterná, dom B10.1",
+   "year": 2023,
+   "flats": 76,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Arboria BD10, s. r. o."
+   ]
+  },
+  {
+   "name": "Zelený dvor",
+   "year": 2023,
+   "flats": 60,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "ZD, s. r. o."
+   ]
+  },
+  {
+   "name": "Cukrová I",
+   "year": 2024,
+   "flats": 315,
+   "finished": 114,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Cukrová I, s.r.o."
+   ]
+  },
+  {
+   "name": "Arboria, Veterná, dom D4",
+   "year": 2024,
+   "flats": 79,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Arboria D4, s.r.o."
+   ]
+  },
+  {
+   "name": "Rezidencia Orolská záhrada",
+   "year": 2025,
+   "flats": 55,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Orolská záhrada s.r.o."
+   ]
+  },
+  {
+   "name": "Bytový dom, Biatec Development",
+   "year": 2025,
+   "flats": 31,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "Biatec Developtment, s.r.o."
+   ]
+  },
+  {
+   "name": "Bytový dom s občianskou vybavenosťou, CASMAR REALITY",
+   "year": 2025,
+   "flats": 30,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "CASMAR REALITY, s.r.o."
+   ]
+  },
+  {
+   "name": "Rezidencia B. S. Timravy",
+   "year": 2025,
+   "flats": 30,
+   "finished": 0,
+   "extended": [],
+   "plan": false,
+   "companies": [
+    "BOTRAN, spol. s r.o."
+   ]
+  },
+  {
+   "name": "CRYSTAL",
+   "year": 2026,
+   "flats": 39,
+   "finished": 0,
+   "extended": [],
+   "plan": true,
+   "companies": [
+    "CASMAR REALITY, s.r.o."
+   ]
+  },
+  {
+   "name": "Kamenný mlyn II",
+   "year": 2026,
+   "flats": 20,
+   "finished": 0,
+   "extended": [],
+   "plan": true,
+   "companies": [
+    "RUTINNI, s.r.o."
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "name": "Arboria, medzi Veternou a Piešťanskou",
+   "finished": 1199,
+   "left": 259
+  },
+  {
+   "name": "Prúdy (Nová Trnava), Včelárska",
+   "finished": 455,
+   "left": 861
+  },
+  {
+   "name": "Cukrová ulica a bývalý cukrovar",
+   "finished": 283,
+   "left": 235
+  },
+  {
+   "name": "Mikovíniho",
+   "finished": 257,
+   "left": 0
+  },
+  {
+   "name": "Zelenečská 113",
+   "finished": 157,
+   "left": 0
+  },
+  {
+   "name": "Pri aleji, Ulica gen. Goliána",
+   "finished": 77,
+   "left": 0
+  },
+  {
+   "name": "Modranka, Topoľová (Štvorlístok)",
+   "finished": 77,
+   "left": 0
+  },
+  {
+   "name": "Ulica Jána Bottu",
+   "finished": 68,
+   "left": 0
+  },
+  {
+   "name": "City Residence, Štefánikova",
+   "finished": 61,
+   "left": 0
+  },
+  {
+   "name": "Nevädzová",
+   "finished": 50,
+   "left": 0
+  },
+  {
+   "name": "Kamenný mlyn (Byty Kamenáč)",
+   "finished": 97,
+   "left": 0
+  },
+  {
+   "name": "Orolská záhrada",
+   "finished": 0,
+   "left": 55
+  },
+  {
+   "name": "Ulica B. S. Timravy",
+   "finished": 0,
+   "left": 30
+  }
+ ],
+ "population": [
+  {
+   "year": 2005,
+   "residents": 67644,
+   "born": 670,
+   "died": 604,
+   "arrived": 1103,
+   "left": 1169
+  },
+  {
+   "year": 2006,
+   "residents": 67343,
+   "born": 669,
+   "died": 559,
+   "arrived": 731,
+   "left": 1142
+  },
+  {
+   "year": 2007,
+   "residents": 66754,
+   "born": 673,
+   "died": 628,
+   "arrived": 752,
+   "left": 1386
+  },
+  {
+   "year": 2008,
+   "residents": 66327,
+   "born": 691,
+   "died": 590,
+   "arrived": 655,
+   "left": 1183
+  },
+  {
+   "year": 2009,
+   "residents": 66060,
+   "born": 661,
+   "died": 556,
+   "arrived": 701,
+   "left": 1073
+  },
+  {
+   "year": 2010,
+   "residents": 65668,
+   "born": 708,
+   "died": 620,
+   "arrived": 752,
+   "left": 1232
+  },
+  {
+   "year": 2011,
+   "residents": 65332,
+   "born": 675,
+   "died": 598,
+   "arrived": 834,
+   "left": 1247
+  },
+  {
+   "year": 2012,
+   "residents": 65145,
+   "born": 713,
+   "died": 611,
+   "arrived": 818,
+   "left": 1107
+  },
+  {
+   "year": 2013,
+   "residents": 65018,
+   "born": 706,
+   "died": 630,
+   "arrived": 876,
+   "left": 1079
+  },
+  {
+   "year": 2014,
+   "residents": 64734,
+   "born": 701,
+   "died": 591,
+   "arrived": 875,
+   "left": 1269
+  },
+  {
+   "year": 2015,
+   "residents": 64525,
+   "born": 698,
+   "died": 729,
+   "arrived": 929,
+   "left": 1107
+  },
+  {
+   "year": 2016,
+   "residents": 64399,
+   "born": 756,
+   "died": 678,
+   "arrived": 1016,
+   "left": 1220
+  },
+  {
+   "year": 2017,
+   "residents": 64168,
+   "born": 756,
+   "died": 721,
+   "arrived": 895,
+   "left": 1161
+  },
+  {
+   "year": 2018,
+   "residents": 63918,
+   "born": 733,
+   "died": 747,
+   "arrived": 966,
+   "left": 1202
+  },
+  {
+   "year": 2019,
+   "residents": 63755,
+   "born": 756,
+   "died": 751,
+   "arrived": 976,
+   "left": 1144
+  },
+  {
+   "year": 2020,
+   "residents": 63412,
+   "born": 708,
+   "died": 759,
+   "arrived": 917,
+   "left": 1209
+  },
+  {
+   "year": 2021,
+   "residents": 62786,
+   "born": 736,
+   "died": 1035,
+   "arrived": 918,
+   "left": 1245
+  },
+  {
+   "year": 2022,
+   "residents": 62397,
+   "born": 638,
+   "died": 818,
+   "arrived": 1033,
+   "left": 1242
+  },
+  {
+   "year": 2023,
+   "residents": 62512,
+   "born": 598,
+   "died": 750,
+   "arrived": 1173,
+   "left": 906
+  },
+  {
+   "year": 2024,
+   "residents": 62749,
+   "born": 508,
+   "died": 731,
+   "arrived": 1244,
+   "left": 784
+  },
+  {
+   "year": 2025,
+   "residents": 62743,
+   "born": 465,
+   "died": 676,
+   "arrived": 1176,
+   "left": 971
+  },
+  {
+   "year": 2026,
+   "residents": 62600,
+   "born": 440,
+   "died": 611,
+   "arrived": 1208,
+   "left": 1180
+  }
+ ],
+ "ages": [
+  432,
+  471,
+  492,
+  572,
+  646,
+  691,
+  660,
+  664,
+  674,
+  645,
+  653,
+  613,
+  608,
+  607,
+  597,
+  580,
+  602,
+  556,
+  564,
+  530,
+  531,
+  550,
+  525,
+  505,
+  476,
+  504,
+  520,
+  571,
+  601,
+  621,
+  634,
+  699,
+  784,
+  852,
+  935,
+  949,
+  960,
+  888,
+  918,
+  998,
+  968,
+  1030,
+  1016,
+  1021,
+  987,
+  978,
+  993,
+  1128,
+  1108,
+  1053,
+  1123,
+  1047,
+  1022,
+  938,
+  878,
+  783,
+  794,
+  807,
+  719,
+  708,
+  735,
+  728,
+  786,
+  767,
+  745,
+  771,
+  821,
+  807,
+  784,
+  803,
+  890,
+  842,
+  848,
+  752,
+  747,
+  782,
+  684,
+  597,
+  545,
+  481,
+  431,
+  361,
+  307,
+  293,
+  256,
+  203,
+  171,
+  137,
+  124,
+  96,
+  86,
+  69,
+  53,
+  43,
+  29,
+  18,
+  7,
+  9,
+  2,
+  5,
+  3,
+  0,
+  1,
+  2
+ ],
+ "streets": {
+  "listed": [
+   [
+    "Ulica Vladimíra Clementisa",
+    3347,
+    398,
+    1197
+   ],
+   [
+    "Ulica gen.Goliána",
+    2561,
+    286,
+    728
+   ],
+   [
+    "Na hlinách",
+    2401,
+    290,
+    555
+   ],
+   [
+    "Ulica Hospodárska",
+    2176,
+    255,
+    730
+   ],
+   [
+    "Ulica Veterná",
+    2067,
+    400,
+    454
+   ],
+   [
+    "Ulica Čajkovského",
+    1800,
+    208,
+    535
+   ],
+   [
+    "Ulica Botanická",
+    1670,
+    270,
+    457
+   ],
+   [
+    "Ulica Jiráskova",
+    1366,
+    149,
+    436
+   ],
+   [
+    "Ulica Teodora Tekela",
+    1359,
+    192,
+    411
+   ],
+   [
+    "Ulica Spartakovská",
+    1253,
+    157,
+    410
+   ],
+   [
+    "Ulica Juraja Slottu",
+    1248,
+    189,
+    384
+   ],
+   [
+    "Špačinská cesta",
+    1244,
+    180,
+    328
+   ],
+   [
+    "Ulica Hlboká",
+    1153,
+    140,
+    424
+   ],
+   [
+    "Ulica Tehelná",
+    1098,
+    116,
+    399
+   ],
+   [
+    "Ulica Andreja Kubinu",
+    1014,
+    99,
+    324
+   ],
+   [
+    "Ulica Gejzu Dusíka",
+    984,
+    122,
+    263
+   ],
+   [
+    "Ulica Koniarekova",
+    971,
+    157,
+    206
+   ],
+   [
+    "Ulica Ludvika van Beethovena",
+    792,
+    119,
+    226
+   ],
+   [
+    "Okružná ulica",
+    760,
+    103,
+    226
+   ],
+   [
+    "Ulica J.G.Tajovského",
+    755,
+    97,
+    193
+   ],
+   [
+    "Saleziánska ulica",
+    745,
+    105,
+    237
+   ],
+   [
+    "Zelenečská ulica",
+    732,
+    96,
+    238
+   ],
+   [
+    "Ulica Vajanského",
+    684,
+    115,
+    198
+   ],
+   [
+    "Ulica Nerudova",
+    623,
+    73,
+    153
+   ],
+   [
+    "Ulica Mozartova",
+    618,
+    84,
+    152
+   ],
+   [
+    "Ulica Bedřicha Smetanu",
+    613,
+    77,
+    165
+   ],
+   [
+    "Novomestská ulica",
+    602,
+    150,
+    66
+   ],
+   [
+    "Ulica Seredská",
+    594,
+    90,
+    166
+   ],
+   [
+    "Ulica Jána Bottu",
+    545,
+    94,
+    120
+   ],
+   [
+    "Ulica Jána Hajdóczyho",
+    529,
+    72,
+    131
+   ],
+   [
+    "Poštová ulica",
+    516,
+    88,
+    170
+   ],
+   [
+    "Coburgova ulica",
+    492,
+    86,
+    110
+   ],
+   [
+    "Ulica Ľudmily Podjavorinskej",
+    480,
+    73,
+    149
+   ],
+   [
+    "Ulica Šafárikova",
+    447,
+    66,
+    137
+   ],
+   [
+    "Ulica Mikovíniho",
+    383,
+    69,
+    32
+   ],
+   [
+    "Ulica Študentská",
+    380,
+    51,
+    115
+   ],
+   [
+    "Ulica Tamaškovičova",
+    313,
+    37,
+    102
+   ],
+   [
+    "Starohájska ulica",
+    298,
+    40,
+    106
+   ],
+   [
+    "Ulica Františkánska",
+    298,
+    51,
+    54
+   ],
+   [
+    "Včelárska ulica",
+    295,
+    52,
+    16
+   ],
+   [
+    "Olympijská ulica",
+    286,
+    34,
+    93
+   ],
+   [
+    "Dedinská ulica",
+    281,
+    33,
+    100
+   ],
+   [
+    "Ulica Johna Dopyeru",
+    265,
+    62,
+    17
+   ],
+   [
+    "Jazdecká ulica",
+    264,
+    40,
+    25
+   ],
+   [
+    "Ulica Topoľová",
+    236,
+    33,
+    47
+   ],
+   [
+    "Ulica Hlavná",
+    227,
+    27,
+    77
+   ],
+   [
+    "Ulica Sladovnícka",
+    225,
+    38,
+    57
+   ],
+   [
+    "Ulica Bučianska",
+    221,
+    33,
+    82
+   ],
+   [
+    "Ulica Javorová",
+    216,
+    32,
+    56
+   ],
+   [
+    "Ulica Terézie Vansovej",
+    216,
+    32,
+    74
+   ],
+   [
+    "Ulica Bosniacka",
+    214,
+    23,
+    76
+   ],
+   [
+    "Rovná ulica",
+    208,
+    31,
+    72
+   ],
+   [
+    "Ulica Gábora Steinera",
+    207,
+    33,
+    64
+   ],
+   [
+    "Ulica Andreja Hlinku",
+    203,
+    33,
+    71
+   ],
+   [
+    "Ulica Pažitná",
+    198,
+    35,
+    48
+   ],
+   [
+    "Ulica Slovanská",
+    196,
+    26,
+    54
+   ],
+   [
+    "Ulica Slnečná",
+    195,
+    31,
+    56
+   ],
+   [
+    "Ulica Andreja Žarnova",
+    187,
+    36,
+    45
+   ],
+   [
+    "Dúhová ulica",
+    185,
+    42,
+    9
+   ],
+   [
+    "Ulica Adama Štrekára",
+    185,
+    28,
+    20
+   ],
+   [
+    "Ulica A.Sládkoviča",
+    183,
+    26,
+    55
+   ],
+   [
+    "Ulica Jána Sambucusa",
+    179,
+    24,
+    45
+   ],
+   [
+    "Ulica Štefana Moyzesa",
+    179,
+    29,
+    48
+   ],
+   [
+    "Ulica Kozácka",
+    176,
+    28,
+    62
+   ],
+   [
+    "Ulica Odbojárska",
+    172,
+    25,
+    41
+   ],
+   [
+    "Bežecká ulica",
+    170,
+    50,
+    4
+   ],
+   [
+    "Ulica Lomonosovova",
+    170,
+    16,
+    51
+   ],
+   [
+    "Ulica Halenárska",
+    169,
+    32,
+    24
+   ],
+   [
+    "Ulica Hviezdna",
+    169,
+    36,
+    14
+   ],
+   [
+    "Rajčurská ulica",
+    165,
+    19,
+    44
+   ],
+   [
+    "Ulica Leoša Janáčka",
+    159,
+    16,
+    68
+   ],
+   [
+    "Lúčna ulica",
+    158,
+    21,
+    39
+   ],
+   [
+    "Schumerova ulica",
+    156,
+    50,
+    7
+   ],
+   [
+    "Ulica Palárikova",
+    156,
+    26,
+    45
+   ],
+   [
+    "Ulica Richarda Vandru",
+    155,
+    47,
+    3
+   ],
+   [
+    "Ulica Hadriána Radvániho",
+    154,
+    41,
+    10
+   ],
+   [
+    "Ulica Ustianska",
+    154,
+    19,
+    43
+   ],
+   [
+    "Ulica Evy Kostolányiovej",
+    153,
+    55,
+    8
+   ],
+   [
+    "Ulica Titusa Zemana",
+    152,
+    46,
+    6
+   ],
+   [
+    "Ulica Maxima Gorkého",
+    150,
+    23,
+    50
+   ],
+   [
+    "Ulica Kornela Mahra",
+    148,
+    33,
+    22
+   ],
+   [
+    "Ulica Kollárova",
+    145,
+    31,
+    31
+   ],
+   [
+    "Ulica Mýtna",
+    143,
+    22,
+    41
+   ],
+   [
+    "Farárske",
+    137,
+    44,
+    15
+   ],
+   [
+    "Ulica Bradlanská",
+    133,
+    27,
+    42
+   ],
+   [
+    "Ulica sv.Cyrila a Metoda",
+    133,
+    26,
+    30
+   ],
+   [
+    "Záhradná ulica",
+    130,
+    49,
+    3
+   ],
+   [
+    "Kopánková ulica",
+    127,
+    11,
+    40
+   ],
+   [
+    "Ulica Mikuláša Koperníka",
+    127,
+    20,
+    49
+   ],
+   [
+    "Višňová ulica",
+    126,
+    34,
+    3
+   ],
+   [
+    "Ulica Ľudová",
+    125,
+    17,
+    42
+   ],
+   [
+    "Ulica Bernolákova",
+    124,
+    20,
+    32
+   ],
+   [
+    "Ulica Osvaldova",
+    124,
+    17,
+    37
+   ],
+   [
+    "Ulica Štefana C.Parráka",
+    124,
+    21,
+    46
+   ],
+   [
+    "Ulica Nevädzová",
+    123,
+    16,
+    30
+   ],
+   [
+    "Ulica Vančurova",
+    123,
+    18,
+    44
+   ],
+   [
+    "Bratislavská ulica",
+    119,
+    17,
+    52
+   ],
+   [
+    "Ulica Letecká",
+    119,
+    19,
+    23
+   ],
+   [
+    "Ulica Orgovánová",
+    118,
+    27,
+    23
+   ],
+   [
+    "Ulica Kapitulská",
+    115,
+    20,
+    18
+   ],
+   [
+    "Ulica Martina Benku",
+    113,
+    11,
+    37
+   ],
+   [
+    "Ulica Jeruzalemská",
+    112,
+    18,
+    30
+   ],
+   [
+    "Ulica Williama Schiffera",
+    112,
+    20,
+    9
+   ],
+   [
+    "Ulica Hraničná",
+    110,
+    19,
+    38
+   ],
+   [
+    "Ulica Átriová",
+    110,
+    14,
+    26
+   ],
+   [
+    "Šípová ulica",
+    110,
+    13,
+    37
+   ],
+   [
+    "Ulica Robotnícka",
+    109,
+    12,
+    30
+   ],
+   [
+    "Tichá ulica",
+    108,
+    12,
+    42
+   ],
+   [
+    "Ulica 9.mája",
+    108,
+    6,
+    35
+   ],
+   [
+    "Čerešňová ulica",
+    103,
+    11,
+    17
+   ],
+   [
+    "Ulica Hornopotočná",
+    102,
+    17,
+    11
+   ],
+   [
+    "Ulica Jarná",
+    101,
+    19,
+    17
+   ],
+   [
+    "Ulica Krajná",
+    99,
+    14,
+    23
+   ],
+   [
+    "Východná ulica",
+    98,
+    24,
+    17
+   ],
+   [
+    "Ulica Jána Hlubíka",
+    97,
+    14,
+    32
+   ],
+   [
+    "Ulica Sibírska",
+    96,
+    15,
+    36
+   ],
+   [
+    "Stromová ulica",
+    95,
+    16,
+    35
+   ],
+   [
+    "Ulica Vlárska",
+    95,
+    12,
+    36
+   ],
+   [
+    "Cukrovarská ulica",
+    94,
+    26,
+    4
+   ],
+   [
+    "Priečna ulica",
+    94,
+    34,
+    1
+   ],
+   [
+    "Ulica Lichardova",
+    94,
+    12,
+    21
+   ],
+   [
+    "Pekná ulica",
+    92,
+    21,
+    9
+   ],
+   [
+    "Legionárska ulica",
+    89,
+    16,
+    24
+   ],
+   [
+    "Slovenská ulica",
+    88,
+    17,
+    23
+   ],
+   [
+    "Ulica Ivana Krasku",
+    88,
+    10,
+    13
+   ],
+   [
+    "Bulharská ulica",
+    87,
+    12,
+    31
+   ],
+   [
+    "Tulipánová ulica",
+    87,
+    8,
+    30
+   ],
+   [
+    "Ulica Františka Veselovského",
+    87,
+    11,
+    33
+   ],
+   [
+    "Ulica Jánošíkova",
+    87,
+    11,
+    29
+   ],
+   [
+    "Ulica Kukučínova",
+    87,
+    13,
+    21
+   ],
+   [
+    "Koceľova ulica",
+    85,
+    6,
+    30
+   ],
+   [
+    "Ulica Oskára Čepana",
+    85,
+    22,
+    6
+   ],
+   [
+    "Ulica Štúrova",
+    85,
+    12,
+    38
+   ],
+   [
+    "Ulica Andreja Kmeťa",
+    83,
+    13,
+    19
+   ],
+   [
+    "Ulica Hurbanova",
+    83,
+    17,
+    18
+   ],
+   [
+    "Ulica Oblúková",
+    83,
+    12,
+    28
+   ],
+   [
+    "Ulica Pavla Hlbinu",
+    83,
+    18,
+    15
+   ],
+   [
+    "Ulica Gavlovičova",
+    81,
+    8,
+    27
+   ],
+   [
+    "Ulica Markovičova",
+    81,
+    6,
+    29
+   ],
+   [
+    "Ulica Západná",
+    81,
+    12,
+    24
+   ],
+   [
+    "Ulica Ferka Urbánka",
+    80,
+    12,
+    25
+   ],
+   [
+    "Dolné bašty",
+    78,
+    9,
+    29
+   ],
+   [
+    "Ulica Juraja Fándlyho",
+    77,
+    14,
+    33
+   ],
+   [
+    "Ulica Pavla Mudroňa",
+    76,
+    11,
+    7
+   ],
+   [
+    "Ulica Staničná",
+    76,
+    13,
+    19
+   ],
+   [
+    "Ulica Dolnopotočná",
+    75,
+    8,
+    24
+   ],
+   [
+    "Ulica Paulínska",
+    75,
+    13,
+    21
+   ],
+   [
+    "Ulica Rekreačná",
+    74,
+    17,
+    8
+   ],
+   [
+    "Malženická cesta",
+    73,
+    25,
+    6
+   ],
+   [
+    "Medziháj",
+    73,
+    15,
+    12
+   ],
+   [
+    "Spojná ulica",
+    73,
+    10,
+    16
+   ],
+   [
+    "Ulica Rudolfa Dilonga",
+    73,
+    16,
+    25
+   ],
+   [
+    "Ulica Hodžova",
+    72,
+    11,
+    21
+   ],
+   [
+    "Ulica Kuzmányho",
+    72,
+    12,
+    16
+   ],
+   [
+    "Ulica Lovecká",
+    72,
+    4,
+    20
+   ],
+   [
+    "Ulica Pekárska",
+    72,
+    5,
+    19
+   ],
+   [
+    "Strmá ulica",
+    71,
+    11,
+    18
+   ],
+   [
+    "Ulica Petra Pázmaňa",
+    70,
+    10,
+    33
+   ],
+   [
+    "Ulica Stredná",
+    69,
+    7,
+    34
+   ],
+   [
+    "Ulica Bočná",
+    67,
+    10,
+    15
+   ],
+   [
+    "Ulica Športová",
+    66,
+    10,
+    29
+   ],
+   [
+    "Ulica Kalinčiakova",
+    65,
+    10,
+    22
+   ],
+   [
+    "Ulica Modranská",
+    64,
+    20,
+    11
+   ],
+   [
+    "Ulica Ružová",
+    64,
+    1,
+    18
+   ],
+   [
+    "Orechová ulica",
+    63,
+    14,
+    3
+   ],
+   [
+    "Ulica Mierová",
+    62,
+    9,
+    24
+   ],
+   [
+    "Kočišské",
+    60,
+    8,
+    13
+   ],
+   [
+    "Traťová ulica",
+    60,
+    11,
+    12
+   ],
+   [
+    "Ulica Komenského",
+    60,
+    8,
+    25
+   ],
+   [
+    "Ulica parašutistov",
+    60,
+    5,
+    21
+   ],
+   [
+    "Ulica Suchá",
+    58,
+    9,
+    21
+   ],
+   [
+    "Zimná ulica",
+    58,
+    12,
+    3
+   ],
+   [
+    "Ulica Poľná",
+    56,
+    7,
+    16
+   ],
+   [
+    "Ulica Zavarská",
+    56,
+    9,
+    14
+   ],
+   [
+    "Ulica Krížová",
+    54,
+    8,
+    11
+   ],
+   [
+    "Ulica Kvetná",
+    54,
+    12,
+    9
+   ],
+   [
+    "Ulica Petzvalova",
+    53,
+    8,
+    8
+   ],
+   [
+    "Dobšinského ulica",
+    52,
+    21,
+    3
+   ],
+   [
+    "Ulica Konštantína Čulena",
+    51,
+    10,
+    14
+   ],
+   [
+    "Ulica E.M.Šoltésovej",
+    50,
+    12,
+    10
+   ],
+   [
+    "Ulica Hviezdoslavova",
+    50,
+    7,
+    15
+   ],
+   [
+    "Ulica Jasná",
+    50,
+    8,
+    11
+   ],
+   [
+    "Ulica Malá",
+    50,
+    5,
+    10
+   ],
+   [
+    "Ulica Nobelova",
+    50,
+    5,
+    16
+   ],
+   [
+    "Ulica Vodná",
+    50,
+    7,
+    11
+   ],
+   [
+    "Ulica Školská",
+    50,
+    5,
+    11
+   ]
+  ],
+  "small": {
+   "streets": 115,
+   "residents": 2417
+  },
+  "without_address": 3004
+ },
+ "rows": {
+  "population": 22,
+  "streets": 302,
+  "ages": 104,
+  "buildings": 28496
+ }
+}

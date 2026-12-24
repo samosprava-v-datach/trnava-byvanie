@@ -1,0 +1,99 @@
+{
+ "about": "Copied by hand from the table of the city. `flats` are all flats, `free` the free ones, null when the city states none.",
+ "date": "2026-12-01",
+ "source": "https://www.trnava.sk/uradna-tabula/14946/volne-najomne-a-socialne-byty-vo-vlastnictve-mesta-trnavy-k-1-decembru-2026",
+ "total": 689,
+ "total_free": 11,
+ "groups": [
+  {
+   "name": "Nájomné byty postavené s podporou štátu",
+   "rows": [
+    [
+     "Veterná 18C–F",
+     60,
+     1
+    ],
+    [
+     "Františkánska 3",
+     20,
+     0
+    ],
+    [
+     "Františkánska 24",
+     40,
+     0
+    ],
+    [
+     "Tajovského 20–21",
+     88,
+     2
+    ],
+    [
+     "V. Clementisa 72–83",
+     98,
+     0
+    ],
+    [
+     "Coburgova 60A–C",
+     24,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Byty nižšieho štandardu",
+   "rows": [
+    [
+     "Coburgova 78",
+     8,
+     0
+    ],
+    [
+     "Malženická 1",
+     24,
+     2
+    ],
+    [
+     "Rybníková 8",
+     5,
+     0
+    ],
+    [
+     "Námestie sv. Mikuláša 4",
+     11,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Malometrážne byty, V. Clementisa 51",
+   "rows": [
+    [
+     "V. Clementisa 51",
+     194,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Ubytovňa, Coburgova 27",
+   "rows": [
+    [
+     "Coburgova 27",
+     33,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Ostatné mestské byty",
+   "rows": [
+    [
+     "Ostatné byty",
+     84,
+     2
+    ]
+   ]
+  }
+ ]
+}

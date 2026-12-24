@@ -1,0 +1,221 @@
+{
+ "about": "Positions set by hand from the source named in `from`. They are approximate. `side` is where the label stands. `finished` are approvals for use, `projects` are names from permits.json. `unplaced` are projects whose position is unknown. `schools` are addresses that OpenStreetMap does not have.",
+ "sites": [
+  {
+   "name": "Arboria, medzi Veternou a Piešťanskou",
+   "label": "Arboria",
+   "side": "below",
+   "lat": 48.3889,
+   "lon": 17.6053,
+   "from": "domy na Novomestskej, OpenStreetMap",
+   "finished": [
+    "OSaŽP/1257-2749/2017/Ivá",
+    "OSaŽP/32139-63357/2017/Ivá",
+    "OSaŽP/210-8623/2018/Ivá",
+    "OSaŽP/33001-47934/2018/Ivá",
+    "OSaŽP/36905-101343/2019/Ivá",
+    "OSaŽP/36904-101345/2019/Ivá",
+    "OSaŽP/39013-107807/2021/Ivá, OSaŽP/414-107807/2021/Ivá",
+    "OSaŽP/39015-107810/2021/Ivá, OSaŽP/416-107810/2021/Ivá",
+    "OSaŽP/42325-124638/2023/Ivá",
+    "OSaŽP/42329-124650/2023/Ivá",
+    "OSaŽP/45470-103925/2025/Ivá",
+    "OSaŽP/45469-103926/2025/Ivá",
+    "OSaŽP/37280-82039/2021/Ivá",
+    "OSaŽP/40999-114150/2022/Ivá"
+   ],
+   "projects": [
+    "Arboria, Veterná, dom B10.1",
+    "Arboria, Veterná, dom B10.2",
+    "Arboria, Veterná, dom D4"
+   ]
+  },
+  {
+   "name": "Prúdy (Nová Trnava), Včelárska",
+   "label": "Prúdy",
+   "side": "right",
+   "lat": 48.3747,
+   "lon": 17.6074,
+   "from": "domy na Včelárskej, OpenStreetMap",
+   "finished": [
+    "OSaŽP/284-82304/2023/Šm",
+    "OSaŽP/1240-90475/2024/Šm"
+   ],
+   "projects": [
+    "Nová Trnava, budova SO 101",
+    "Nová Trnava, budova SO 102",
+    "Nová Trnava, budova SO 103",
+    "Nová Trnava, budova SO 104",
+    "Nová Trnava, budova SO 107"
+   ]
+  },
+  {
+   "name": "Cukrová ulica a bývalý cukrovar",
+   "label": "Cukrová",
+   "side": "left",
+   "lat": 48.3865,
+   "lon": 17.5799,
+   "from": "rozostavané domy, OpenStreetMap",
+   "finished": [
+    "OSaŽP/307-6333/2023/Ká",
+    "OSaŽP/39935-85401/2023/Ká",
+    "OSaŽP/713-15859/2024/Mi",
+    "OSaŽP/48713-98170/2026/Kbš",
+    "OSaŽP/57081-131619/2026/Šm"
+   ],
+   "projects": [
+    "Cukrová I",
+    "Obytná zóna Cukrová (Rybník), 9 domov"
+   ]
+  },
+  {
+   "name": "Mikovíniho",
+   "label": "Mikovíniho",
+   "side": "right",
+   "lat": 48.3584,
+   "lon": 17.5914,
+   "from": "súpisné čísla 9548 a 10119",
+   "finished": [
+    "OSaŽP/1056-15161/2020/Ká",
+    "OSaŽP/42502-99742/2024/Ká"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Zelenečská 113",
+   "label": "Zelenečská 113",
+   "side": "left",
+   "lat": 48.35773,
+   "lon": 17.5891,
+   "from": "adresa",
+   "finished": [
+    "OSaŽP/30305-19665/2017/Kch",
+    "OSaŽP/35199-86125/2017/Kch",
+    "OSaŽP/35264-83502/2018/Kch",
+    "OSaŽP/34241-27519/2019/Kch",
+    "OSaŽP/37481-121458/2020/Kch",
+    "OSaŽP/38345-78037/2022/Kch"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Pri aleji, Ulica gen. Goliána",
+   "label": "Pri aleji",
+   "side": "left",
+   "lat": 48.3562,
+   "lon": 17.5878,
+   "from": "južný okraj Linčianskej pri OC Island, trnavskyhlas.sk",
+   "finished": [
+    "OSaŽP/44039-94199/2025/Šm"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Modranka, Topoľová (Štvorlístok)",
+   "label": "Topoľová",
+   "side": "left",
+   "lat": 48.3427,
+   "lon": 17.617,
+   "from": "súpisné čísla 9582 až 9584",
+   "finished": [
+    "OSaŽP/1069-81045/2020/Ká"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Ulica Jána Bottu",
+   "label": "J. Bottu",
+   "side": "left",
+   "lat": 48.3716,
+   "lon": 17.57577,
+   "from": "súpisné číslo 9274",
+   "finished": [
+    "OSaŽP/30465-64450/2016/Šm"
+   ],
+   "projects": []
+  },
+  {
+   "name": "City Residence, Štefánikova",
+   "label": "City Residence",
+   "side": "left",
+   "lat": 48.3803,
+   "lon": 17.5834,
+   "from": "súpisné číslo 9372",
+   "finished": [
+    "OSaŽP/913-16625/2019/Ká"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Nevädzová",
+   "label": "Nevädzová",
+   "side": "left",
+   "lat": 48.363,
+   "lon": 17.5872,
+   "from": "súpisné čísla 9183 a 9324",
+   "finished": [
+    "OSaŽP/35261-90478/2017/Šm",
+    "OSaŽP/36597-99309/2018/Šm"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Kamenný mlyn (Byty Kamenáč)",
+   "label": "Kamenáč",
+   "side": "left",
+   "lat": 48.37054,
+   "lon": 17.56337,
+   "from": "OpenStreetMap: Byty Kamenáč",
+   "finished": [
+    "OSaŽP/62363-157620/2026/Šm"
+   ],
+   "projects": []
+  },
+  {
+   "name": "Orolská záhrada",
+   "label": "Orolská",
+   "side": "left",
+   "lat": 48.37438,
+   "lon": 17.5881,
+   "from": "OpenStreetMap",
+   "finished": [],
+   "projects": [
+    "Rezidencia Orolská záhrada"
+   ]
+  },
+  {
+   "name": "Ulica B. S. Timravy",
+   "label": "Timravy",
+   "side": "right",
+   "lat": 48.3713,
+   "lon": 17.5919,
+   "from": "ulica",
+   "finished": [],
+   "projects": [
+    "Rezidencia B. S. Timravy"
+   ]
+  }
+ ],
+ "unplaced": [
+  "CRYSTAL",
+  "Bytový dom s občianskou vybavenosťou, CASMAR REALITY",
+  "Bytový dom, Biatec Development",
+  "Zelený dvor",
+  "Kamenný mlyn II"
+ ],
+ "schools": {
+  "L. van Beethovena 16": [
+   48.37289,
+   17.56817
+  ],
+  "Markovičova 1/A": null,
+  "Medová ulica 10241/25": [
+   48.3752,
+   17.6075
+  ],
+  "Nám.Slov.uč.tovarišstva 1": [
+   48.391,
+   17.59725
+  ]
+ }
+}

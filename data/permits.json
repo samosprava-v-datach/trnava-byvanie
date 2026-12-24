@@ -1,0 +1,350 @@
+{
+ "about": "Checked by hand. `finished` are approvals for use that belong to the permit, `extended` are extensions of its validity. `complete` says that nothing is left to build. `reviewed` are other decisions that belong to no permit in the list.",
+ "projects": [
+  {
+   "name": "Nová Trnava, budova SO 101",
+   "permit": "OSaŽP/550-18704/2021/Šm",
+   "finished": [],
+   "extended": [
+    "OSaŽP/1233-4002/2024/Šm",
+    "OSaŽP/1154-7612/2026/Šm"
+   ],
+   "complete": false
+  },
+  {
+   "name": "Nová Trnava, budova SO 102",
+   "permit": "OSaŽP/549-20379/2021/Šm",
+   "finished": [],
+   "extended": [
+    "OSaŽP/1234-4370/2024/Šm",
+    "OSaŽP/1156-7857/2026/Šm"
+   ],
+   "complete": false
+  },
+  {
+   "name": "Nová Trnava, budova SO 103",
+   "permit": "OSaŽP/548-33914/2021/Šm",
+   "finished": [],
+   "extended": [
+    "OSaŽP/1235-4394/2024/Šm",
+    "OSaŽP/1157-7907/2026/Šm"
+   ],
+   "complete": false
+  },
+  {
+   "name": "Nová Trnava, budova SO 107",
+   "permit": "OSaŽP/544-70779/2021/Šm",
+   "finished": [],
+   "extended": [
+    "OSaŽP/1236-4410/2024/Šm",
+    "OSaŽP/1158-7964/2026/Šm"
+   ],
+   "complete": false
+  },
+  {
+   "name": "Nová Trnava, budova SO 104",
+   "permit": "OSaŽP/547-71001/2021/Šm",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Nová Trnava, budova SO 105",
+   "permit": "OSaŽP/546-12607/2021/Šm",
+   "finished": [
+    "OSaŽP/284-82304/2023/Šm"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Nová Trnava, budova SO 106",
+   "permit": "OSaŽP/545-18492/2021/Šm",
+   "finished": [
+    "OSaŽP/1240-90475/2024/Šm"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Veterná, dom B10.1",
+   "permit": "OSaŽP/873-23783/2023/Ivá",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Arboria, Veterná, dom B10.2",
+   "permit": "OSaŽP/874-23849/2023/Ivá",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Arboria, Veterná, dom D4",
+   "permit": "OSaŽP/41358-113658/2024/Ivá",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Zelený dvor",
+   "permit": "OSaŽP/139-75795/2023/Bj",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Cukrová I",
+   "permit": "OSaŽP/714-26683/2024/Mi",
+   "finished": [
+    "OSaŽP/48713-98170/2026/Kbš"
+   ],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Obytná zóna Cukrová (Rybník), 9 domov",
+   "permit": "OSaŽP/308-16482/2021/Ká",
+   "finished": [
+    "OSaŽP/307-6333/2023/Ká",
+    "OSaŽP/39935-85401/2023/Ká",
+    "OSaŽP/57081-131619/2026/Šm"
+   ],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Rezidencia Orolská záhrada",
+   "permit": "OSaŽP/42153-98531/2025/Šm",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Bytový dom s občianskou vybavenosťou, CASMAR REALITY",
+   "permit": "OSaŽP/42387-127405/2025/Bj",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "CRYSTAL",
+   "permit": "OSaŽP/419-22790/2026/Kbš",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Rezidencia B. S. Timravy",
+   "permit": "OSaŽP/45413-130116/2025/Šm",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Bytový dom, Biatec Development",
+   "permit": "OSaŽP/42603-133344/2025/Ivá",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Kamenný mlyn II",
+   "permit": "OSaŽP/57766-154519/2026/Kch",
+   "finished": [],
+   "extended": [],
+   "complete": false
+  },
+  {
+   "name": "Cukrovar II",
+   "permit": "OSaŽP/309-83710/2023/Ká",
+   "finished": [
+    "OSaŽP/2470-17706/2025/Ká"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Pri aleji",
+   "permit": "OSaŽP/4803-85623/2023/Šm",
+   "finished": [
+    "OSaŽP/44039-94199/2025/Šm"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Veterná, dom B09.1",
+   "permit": "OSaŽP/240-51560/2022/Ivá",
+   "finished": [
+    "OSaŽP/45470-103925/2025/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Veterná, dom B09.2",
+   "permit": "OSaŽP/242-51608/2022/Ivá",
+   "finished": [
+    "OSaŽP/45469-103926/2025/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Hviezdoslavova – Hornopotočná",
+   "permit": "OSaŽP/212-8880/2022/Kbš",
+   "finished": [
+    "OSaŽP/45391-133427/2024/Kbš"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Cukrovar I",
+   "permit": "OSaŽP/39430-117842/2021/Kch",
+   "finished": [
+    "OSaŽP/713-15859/2024/Mi"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Mikovíniho a Zelenečská",
+   "permit": "OSaŽP/3626-62361/2021/Ká",
+   "finished": [
+    "OSaŽP/42502-99742/2024/Ká"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Hattalova",
+   "permit": "OSaŽP/36702-115428/2020/Kch",
+   "finished": [
+    "OSaŽP/714-121723/2025/Kch",
+    "OSaŽP/44987-127088/2024/Kch"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Veterná, dom B07.2",
+   "permit": "OSaŽP/35866-91263/2020/Ivá",
+   "finished": [
+    "OSaŽP/42329-124650/2023/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Veterná, dom B07.1",
+   "permit": "OSaŽP/35865-90669/2020/Ivá",
+   "finished": [
+    "OSaŽP/42325-124638/2023/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Piešťanská, domy E11 a E12",
+   "permit": "OSaŽP/35596-91486/2020/Ivá",
+   "finished": [
+    "OSaŽP/40999-114150/2022/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Piešťanská, dom BD1",
+   "permit": "OSaŽP/34742-84698/2018/Ivá",
+   "finished": [
+    "OSaŽP/37280-82039/2021/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Arboria, Piešťanská, dom SO 01",
+   "permit": "OSaŽP/979-14216/2018/Ivá",
+   "finished": [
+    "OSaŽP/37280-82039/2021/Ivá"
+   ],
+   "extended": [],
+   "complete": true
+  },
+  {
+   "name": "Bytový dom s vybavenosťou, M & S Development",
+   "permit": "OSaŽP/528-17840/2018/Jč",
+   "finished": [
+    "OSaŽP/37786-119728/2019/Bj"
+   ],
+   "extended": [],
+   "complete": true
+  }
+ ],
+ "reviewed": [
+  "OSaŽP/908-4467/2018/Ul",
+  "OSaŽP/768-7796/2018/Ul",
+  "OSaŽP/212-6891/2018/Ivá",
+  "OSaŽP/7702-19168/2018/Ká",
+  "OSaŽP/210-8623/2018/Ivá",
+  "OSaŽP/32889-48728/2018/Jč",
+  "OSaŽP/1373-60094/2018/Kch",
+  "OSaŽP/33001-47934/2018/Ivá",
+  "OSaŽP/34342-76955/2018/Kch",
+  "OSaŽP/33707-78249/2018/Ul",
+  "OSaŽP/35264-83502/2018/Kch",
+  "OSaŽP/35652-94953/2018/Ivá",
+  "OSaŽP/35653-94954/2018/Ivá",
+  "OSaŽP/36597-99309/2018/Šm",
+  "OSaŽP/1223-1103/2019/Ul",
+  "OSaŽP/582-3916/2019/Šm",
+  "OSaŽP/913-16625/2019/Ká",
+  "OSaŽP/34241-27519/2019/Kch",
+  "OSaŽP/4756-25519/2019/Šm",
+  "OSaŽP/179-70796/2019/Ivá",
+  "OSaŽP/4383-72777/2019/Ká",
+  "OSaŽP/35783-101348/2019/Ul",
+  "OSaŽP/36905-101343/2019/Ivá",
+  "OSaŽP/36904-101345/2019/Ivá",
+  "OSaŽP/37664-117527/2019/Ká",
+  "OSaŽP/37592-119088/2019/Mi",
+  "OSaŽP/3800-22642/2020/Šm",
+  "OSaŽP/1056-15161/2020/Ká",
+  "OSaŽP/1069-81045/2020/Ká",
+  "OSaŽP/35971-88489/2020/Šm",
+  "OSaŽP/37481-121458/2020/Kch",
+  "OSaŽP/304-2276/2021/Ká",
+  "OSaŽP/3036-14302/2021/Kch",
+  "OSaŽP/1038-82516/2021/Kbš",
+  "OSaŽP/39036-101245/2021/Ivá",
+  "OSaŽP/38730-99672/2021/Bj",
+  "OSaŽP/39013-107807/2021/Ivá, OSaŽP/414-107807/2021/Ivá",
+  "OSaŽP/39015-107810/2021/Ivá, OSaŽP/416-107810/2021/Ivá",
+  "OSaŽP/452-7554/2022/Ká",
+  "OSaŽP/77-13658/2022/Šm",
+  "OSaŽP/38345-78037/2022/Kch",
+  "OSaŽP/42360-116849/2022/Šm",
+  "OSaŽP/276-6812/2023/Šm",
+  "OSaŽP/2622-8385/2023/Bj",
+  "OSaŽP/2235-88162/2023/Ivá",
+  "OSaŽP/40598-88579/2023/Šm",
+  "OSaŽP/42100-110511/2023/Ul",
+  "OSaŽP/3451-21588/2025/Kbš",
+  "OSaŽP/42106-73844/2025/Kch",
+  "OSaŽP/43661-96009/2025/Šm",
+  "OSaŽP/44689-118571/2025/Šm",
+  "OSaŽP/48334-132040/2025/Šm",
+  "OSaŽP/61-2098/2026/Bj",
+  "OSaŽP/320-16443/2026/Ul",
+  "OSaŽP/312-20514/2026/Ul",
+  "OSaŽP/3354-16996/2026/Ivá",
+  "OSaŽP/52046-96449/2026/Kbš",
+  "OSaŽP/54510-126579/2026/Jrb",
+  "OSaŽP/61610-147593/2026/Ivá",
+  "OSaŽP/63081-152566/2026/Bj",
+  "OSaŽP/62363-157620/2026/Šm"
+ ]
+}
