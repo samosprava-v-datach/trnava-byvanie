@@ -22,7 +22,7 @@ A push to `main` runs the tests, builds the page and publishes `site/` to
 
 ## Design
 
-`site/samosprava.css`, `site/theme.js`, `site/logo/` and the fonts are copies
+`site/samosprava.css`, `site/theme.js`, `site/report.js`, `site/logo/` and the fonts are copies
 from the shared [design repository](https://github.com/samosprava-v-datach/design).
 Change them there and copy them here. `site/style.css` has only what this page adds.
 
