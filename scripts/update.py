@@ -18,7 +18,7 @@ RAW = ROOT / "data" / "raw"
 OUT = ROOT / "data" / "housing.json"
 PLACES = ROOT / "data" / "places.json"
 PERMITS = ROOT / "data" / "permits.json"  # permits matched with approvals by hand
-SUPPLIERS = "https://ivanvykopal.github.io/trnava-crzp/data/dodavatelia.json"  # the sister site about city spending
+SUPPLIERS = "https://samosprava-v-datach.github.io/trnava-crzp/data/dodavatelia.json"  # the sister site about city spending
 _BASE = "https://egov.trnava.sk/Default.aspx?NavigationState="
 # https://egov.trnava.sk/default.aspx?NavigationState=1100:0: (numbers 5, 7, 7 and 18 of the list), CC BY
 SOURCES = {
