@@ -364,7 +364,7 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
 <footer class="site-foot" id="zdroje"><div class="wrap">
 <b>Samospráva v dátach</b>
 <p class="note">Toto nie je oficiálna stránka mesta. Zdroj: <a href="{CATALOGUE}">otvorené dáta mesta Trnava</a> a ďalšie zdroje uvedené pri údajoch, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY</a>. Údaje sme spočítali a upravili. Stiahnuté {day(updated)}.</p>
-<ul><li><a href="https://ivanvykopal.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li><li><a href="https://ivanvykopal.github.io/trnava-majetkovy-kompas/">Majetkové priznania poslancov Trnavy</a></li></ul>
+<ul><li><a href="https://ivanvykopal.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li></ul>
 <p>Našli ste chybu? Napíšte na <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 </div></footer>
 <script src="streets.js"></script>
