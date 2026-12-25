@@ -41,34 +41,35 @@ def table(head: list[str], rows: list[list[str]]) -> str:
             f"{''.join(f'<th>{h}</th>' for h in head)}</tr></thead><tbody>{cells}</tbody></table></div></details>")
 
 
-def columns(rows: list[dict], label: str) -> str:
-    """Stacked or diverging columns. Each row has `year`, `title` and `parts`: [(class, from, to)] in chart units."""
+def columns(rows: list[dict], label: str, running: int) -> str:
+    """Stacked or diverging columns, hatched for the running year. Each row has `year`, `title` and `parts`: [(class, from, to)] in chart units."""
     low = min([0] + [part[1] for r in rows for part in r["parts"]])
     high = max(part[2] for r in rows for part in r["parts"])
     span = high - low
     place = lambda value: f"{(value - low) / span * 100:.2f}%"
+    mark = lambda year: ' class="part"' if year == running else ""
     items = "".join(
-        f"<li title=\"{escape(r['title'])}\"><span class=\"plot\">"
+        f"<li{mark(r['year'])} title=\"{escape(r['title'])}\"><span class=\"plot\">"
         + "".join(f"<i class=\"{c}\" style=\"bottom:{place(a)};height:{(b - a) / span * 100:.2f}%\"></i>" for c, a, b in r["parts"])
         + f"</span><span class=\"year\"><span>{str(r['year'])[:2]}</span>{str(r['year'])[2:]}</span></li>" for r in rows)
     zero = f"<span class=\"zero\" style=\"--zero:{(0 - low) / span:.4f}\"></span>" if low < 0 else ""
     return f"<div class=\"chart\" role=\"img\" aria-label=\"{escape(label)}\">{zero}<ol>{items}</ol></div>"
 
 
-def finished_chart(years: list[dict]) -> str:
+def finished_chart(years: list[dict], running: int) -> str:
     rows = [{"year": y["year"], "title": f"{y['year']}: {y['bd']} v bytových a {y['rd']} v rodinných domoch",
              "parts": [("a", 0, y["bd"]), ("b", y["bd"], y["bd"] + y["rd"])]} for y in years]
-    return columns(rows, "Nové byty podľa roku, v bytových a rodinných domoch. Čísla sú v tabuľke pod grafom.")
+    return columns(rows, "Nové byty podľa roku, v bytových a rodinných domoch. Čísla sú v tabuľke pod grafom.", running)
 
 
-def movement_chart(people: list[dict]) -> str:
+def movement_chart(people: list[dict], running: int) -> str:
     rows = []
     for p in people:
         natural, moved = p["born"] - p["died"], p["arrived"] - p["left"]
         parts = [(c, min(v, 0), max(v, 0)) for c, v in (("b half", natural), ("a half right", moved))]
         rows.append({"year": p["year"], "parts": parts,
                      "title": f"{p['year']}: narodení mínus zomrelí {signed(natural)}, prisťahovaní mínus odsťahovaní {signed(moved)}"})
-    return columns(rows, "Prirodzený prírastok a sťahovanie podľa roku. Čísla sú v tabuľke pod grafom.")
+    return columns(rows, "Prirodzený prírastok a sťahovanie podľa roku. Čísla sú v tabuľke pod grafom.", running)
 
 
 def ages_chart(ages: list[int]) -> str:
@@ -144,8 +145,8 @@ def map_section(data: dict, places: dict, schools: dict, first: int) -> str:
 </div>
 <p class="picked" aria-live="polite">Ťuknite na ulicu alebo značku.</p>
 {legend("kids", "Podiel detí")}{legend("seniors", "Podiel seniorov")}
-<p class="legend" data-for="sites"><span><i class="c4"></i>dokončené</span><span><i class="gold"></i>povolené a nedokončené</span><span>väčší kruh znamená viac bytov, číslo je súčet</span></p>
-<p class="legend" data-for="schools"><span><i class="gold round"></i>materská škola</span><span><i class="c4 round"></i>základná škola</span><span>počet detí zobrazíte ťuknutím</span></p>
+<p class="legend" data-for="sites"><span><i class="a"></i>dokončené</span><span><i class="b"></i>povolené a nedokončené</span><span>väčší kruh znamená viac bytov, číslo je súčet</span></p>
+<p class="legend" data-for="schools"><span><i class="b round"></i>materská škola</span><span><i class="a round"></i>základná škola</span><span>počet detí zobrazíte ťuknutím</span></p>
 <p class="note">Farebné sú ulice s aspoň 50 obyvateľmi. {f"Na mape chýba {escape(', '.join(lost))}." if lost else ""} Poloha nových domov je približná a mapa ukazuje len väčšie projekty. Na mape nie sú povolené domy, ktorých presnú polohu nepoznáme, napríklad Zelený dvor na Špačinskej ceste. Mapa: © <a href="https://www.openstreetmap.org/copyright">prispievatelia OpenStreetMap</a>, ODbL.</p>
 {table_sites}
 </section>"""
@@ -257,7 +258,7 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
     large = sorted((p for p in data["flats"]["large"] if p["year"] >= first), key=lambda p: (-p["flats"], -p["year"]))[:LARGEST]
     streets = data["streets"]
     peak = max((p for p in people), key=lambda p: p["born"])
-    note = f"Rok {running} ešte nie je celý, údaje sú do {day(updated)}."
+    note = f"Rok {running} je šrafovaný, lebo ešte nie je celý. Údaje sú do {day(updated)}."
 
     flats_table = table(
         ["Rok", "V bytových domoch", "V rodinných domoch", "Spolu", "V stavebných povoleniach"],
@@ -277,12 +278,15 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Byty a obyvatelia Trnavy</title>
 <meta name="description" content="Koľko bytov v Trnave pribudlo, koľko ľudí je v meste prihlásených a ako sa mesto mení.">
+<link rel="icon" href="logo/favicon.svg">
+<link rel="stylesheet" href="samosprava.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
-<header><div class="wrap"><strong>Byty a obyvatelia Trnavy</strong> <span>neoficiálna stránka</span></div></header>
-<main id="obsah" class="wrap">
+<header class="site-head"><div class="wrap"><img src="logo/logo.svg" alt=""><b>Samospráva v dátach</b><span class="name">Byty a obyvatelia Trnavy</span><small>neoficiálny projekt</small><a class="src" href="#zdroje">Odkiaľ sú údaje</a></div></header>
+<main id="obsah">
+<div class="wrap intro">
 <h1>Bytov pribúda, prihlásených obyvateľov {"ubúda" if now < before else "tiež"}</h1>
 <p class="lead">Od roku {first} do roku {last} stavebný úrad povolil užívať <strong>{num(finished)} nových bytov</strong> v bytových domoch. Obyvateľov s trvalým pobytom bolo na konci roka {last} o <strong>{num(abs(before - now))} {"menej" if now < before else "viac"}</strong> ako na konci roka {first - 1}.</p>
 <dl class="figures">
@@ -291,11 +295,12 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
   <div><dt>narodených v roku {last}, v roku {peak["year"]} ich bolo {num(peak["born"])}</dt><dd>{num(by_year[last]["born"])}</dd></div>
 </dl>
 <p class="note">Údaje nehovoria, prečo je to tak. Byt môže byť prázdny alebo prenajatý a ľudia, ktorí v Trnave bývajú bez trvalého pobytu, v počte chýbajú.</p>
+</div>
 
 <section>
 <h2>Koľko bytov sa dokončilo</h2>
 <p class="key"><span class="a">v bytových domoch</span><span class="b">v rodinných domoch v Trnave a v Zavare</span></p>
-{finished_chart(years)}
+{finished_chart(years, running)}
 <p>Od roku {first} do roku {last} pribudlo aj {num(houses)} bytov v rodinných domoch. Stavebný úrad je spoločný pre Trnavu a obec Zavar a pri väčšine rodinných domov miesto neuvádza, preto ich nevieme rozdeliť.</p>
 <p class="note">Počítame byty z rozhodnutí, ktorými úrad povolil stavbu užívať. {note}</p>
 {flats_table}
@@ -316,7 +321,7 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
 <h2>Ako sa mení počet obyvateľov</h2>
 <p>Od roku {first} do roku {last} ubudlo {num(abs(natural))} ľudí preto, že viac ľudí zomrelo, ako sa narodilo. Sťahovaním {"ubudlo" if moved < 0 else "pribudlo"} {num(abs(moved))}. {f"Od roku {people[0]['year']} sa viac ľudí prisťahovalo, ako odsťahovalo, len v rokoch {', '.join(map(str, gained[:-1]))} a {gained[-1]}." if len(gained) > 1 else ""}</p>
 <p class="key"><span class="b">narodení mínus zomrelí</span><span class="a">prisťahovaní mínus odsťahovaní</span></p>
-{movement_chart(people)}
+{movement_chart(people, running)}
 <p class="note">Stĺpec pod čiarou znamená, že obyvateľov ubudlo. {note}</p>
 {people_table}
 </section>
@@ -355,11 +360,12 @@ def render(data: dict, rentals: dict, schools: dict, places: dict) -> str:
 <p>Mená súkromných osôb nezverejňujeme. Zo stavebníkov uvádzame len firmy pri väčších bytových domoch.</p>
 </section>
 </main>
-<footer class="wrap">
-<p>Toto nie je oficiálna stránka mesta. Zdroj: <a href="{CATALOGUE}">otvorené dáta mesta Trnava</a> a ďalšie zdroje uvedené pri údajoch, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY</a>. Údaje sme spočítali a upravili. Stiahnuté {day(updated)}.</p>
-<p>Ďalšie stránky o Trnave: <a href="https://ivanvykopal.github.io/trnava-crzp/">výdavky mesta</a>, <a href="https://ivanvykopal.github.io/trnava-majetkovy-kompas/">majetkové priznania poslancov</a>, <a href="https://ivanvykopal.github.io/municipal-tracker/">dochádzka poslancov</a>.</p>
+<footer class="site-foot" id="zdroje"><div class="wrap">
+<b>Samospráva v dátach</b>
+<p class="note">Toto nie je oficiálna stránka mesta. Zdroj: <a href="{CATALOGUE}">otvorené dáta mesta Trnava</a> a ďalšie zdroje uvedené pri údajoch, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.sk">CC BY</a>. Údaje sme spočítali a upravili. Stiahnuté {day(updated)}.</p>
+<ul><li><a href="https://ivanvykopal.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://ivanvykopal.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li><li><a href="https://ivanvykopal.github.io/trnava-majetkovy-kompas/">Majetkové priznania poslancov Trnavy</a></li></ul>
 <p>Našli ste chybu? Napíšte na <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
-</footer>
+</div></footer>
 <script src="streets.js"></script>
 <script src="map.js"></script>
 </body>

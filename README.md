@@ -20,6 +20,12 @@ download.
 A push to `main` runs the tests, builds the page and publishes `site/` to
 <https://ivanvykopal.github.io/trnava-byvanie/>.
 
+## Design
+
+`site/samosprava.css`, `site/logo/` and the fonts are copies from the shared
+[design repository](https://github.com/samosprava-v-datach/design). Change them
+there and copy them here. `site/style.css` has only what this page adds.
+
 ## Schools and the map
 
 ```bash
