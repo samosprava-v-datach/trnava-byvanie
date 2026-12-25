@@ -18,7 +18,7 @@ keeps the last good data. Use `--stored` to repeat the calculation without a
 download.
 
 A push to `main` runs the tests, builds the page and publishes `site/` to
-<https://ivanvykopal.github.io/trnava-byvanie/>.
+<https://samosprava-v-datach.github.io/trnava-byvanie/>.
 
 ## Design
 
